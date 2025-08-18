@@ -14,14 +14,16 @@ import Service from "../components/Services/Services.jsx";
 import { AboutHeading } from "../components/AboutPage/AboutPage.jsx";
 import { TimelineMain } from "../components/AboutPage/TimelineMain.jsx";
 import AboutUs from "../components/AboutUs/AboutUs.jsx";
-import CoreValue from "../components/CoreValues/CoreValue.jsx";
 
+import { Provide } from "../components/WeProvide/InteractiveWeProvide.jsx";
+import ProductGrid from "../components/CoreValues/CoreValue.jsx";
+  
 export default function App() {
   return (
     
     <BrowserRouter>
         <Routes>
-              <Route path="/" element={ [<RoundedNav/>,<Homepage />,<CoreValue/>,<AboutUs/>,<Mission/>,<OverlayCards/>,<Service/>,<PanelServices/>,<Footer/>]}/>
+              <Route path="/" element={ [<RoundedNav/>,<Homepage />,<ProductGrid/>,<AboutUs/>,<Mission/>,<OverlayCards/>,<Service/>,<Provide/>,<Footer/>]}/>
               <Route path="/services" element={[<RoundedNav/>,<Services />,<Footer/>]} />
               <Route path="/contact" element={[<RoundedNav/>,<ContactForm />,<Footer/>]} />
                <Route path="/about" element={[<RoundedNav/>,<AboutHeading />,<TimelineMain/>,<Footer/>]} />

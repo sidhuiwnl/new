@@ -5,7 +5,7 @@ import { Link } from "react-router-dom";
 
 export default function Footer() {
   return (
-    <footer className="bg-black text-white relative overflow-hidden">
+    <footer className="bg-[#0c0d0e] text-white relative overflow-hidden">
   
       <div className="absolute inset-0 opacity-5">
         <div className="absolute inset-0" style={{

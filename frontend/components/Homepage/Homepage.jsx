@@ -51,7 +51,7 @@ export default function Homepage() {
           <motion.div className="mt-4 sm:mt-6">
             <motion.p
               style={{ y: subheadingY, opacity: subheadingOpacity }}
-              className="text-[#fa6e43] font-extrabold 
+              className="text-[#ed2024] font-extrabold 
                          text-lg xs:text-xl sm:text-2xl md:text-3xl lg:text-4xl xl:text-5xl 
                          tracking-wide text-center sm:text-right"
             >
