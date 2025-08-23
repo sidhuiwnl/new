@@ -5,7 +5,8 @@ import { Link } from "react-router-dom";
 
 export default function Footer() {
   return (
-    <footer className="bg-[#0c0d0e] text-white relative overflow-hidden">
+    // <footer className="bg-[#0c0d0e] text-white relative overflow-hidden">
+        <footer className="bg-[#0f172a] text-white relative overflow-hidden">
   
       <div className="absolute inset-0 opacity-5">
         <div className="absolute inset-0" style={{
@@ -22,14 +23,14 @@ export default function Footer() {
           <div className="lg:col-span-5 space-y-8">
             <div className="space-y-6">
               <div className="flex items-center space-x-4">
-                <div className="w-20 h-14 bg-white rounded-xl flex items-center justify-center">
+                <div className="w-20 h-14 rounded-xl flex items-center justify-center">
                   <img
-                    src="/logo.jpeg"
+                    src="/svglogoplane.png"
                     alt="Logo"
                     className="w-20 h-12 rounded-lg object-cover"
                   />
                 </div>
-                <h2 className="text-3xl font-bold tracking-tight">
+                <h2 className="text-xl font-bold tracking-tight">
                   Electcare
                 </h2>
               </div>
@@ -85,7 +86,7 @@ export default function Footer() {
                   { to: "/contact", label: "Contact" }
                 ].map((link, index) => (
                   <Link 
-                  onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+                  onClick={() => window.scrollTo({ top: 0, behavior: "instant" })}
                     key={index}
                     to={link.to} 
                     className="block text-gray-400 hover:text-white transition-all duration-300 hover:translate-x-2 font-medium"

@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { ChevronLeft, ChevronRight, Calendar } from "lucide-react";
+import { Link } from "react-router-dom";
 
 
 const steps = [
@@ -8,7 +9,7 @@ const steps = [
     title: "Service 1 — Engineering Design & Consulting",
     description:
       "We are providing a detailed electrical desiigns are passed to the panel manufacturing facility for construction. Our engineers use the lan operate within your specifications as required. ",
-    time: "30",
+    time: "1",
     // timeLabel: "sec",
     subtext: "",
   },
@@ -139,7 +140,10 @@ export default function Service() {
 
   return (
     <div className="min-h-screen bg-[#0c0d0e] flex flex-col justify-center items-center p-6 space-y-6">
-     
+       
+        <h1 className="text-4xl md:text-5xl font-light text-center py-4 text-[#888891] tracking-tighter bg-[#0c0d0e]">
+          Our Services 
+        </h1>
       {/* New Services Card (always visible) */}
       <div className="bg-[#1A1A1A] rounded-xl p-6 w-full max-w-6xl text-center">
         <h3 className="text-[#FF4D00] text-lg font-semibold tracking-wide">
@@ -221,10 +225,12 @@ export default function Service() {
 
           {/* CTA */}
           <div>
-            <button className="bg-[#FF4D00] hover:bg-[#e64500] text-white py-2 px-4 rounded-lg font-medium flex items-center space-x-2">
+            <Link 
+            onClick={() => window.scrollTo({ top: 0, behavior: "instant" })}
+            to={"/contact"} className="bg-[#FF4D00] hover:bg-[#e64500] text-white py-2 px-4 rounded-lg font-medium flex items-center space-x-2">
               <Calendar size={16} />
               <span>Contact Us</span>
-            </button>
+            </Link>
             <p className="text-gray-400 text-sm mt-4">
               Contact us to process in action.
             </p>

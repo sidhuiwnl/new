@@ -23,10 +23,10 @@ export default function App() {
     
     <BrowserRouter>
         <Routes>
-              <Route path="/" element={ [<RoundedNav/>,<Homepage />,<ProductGrid/>,<AboutUs/>,<Mission/>,<OverlayCards/>,<Service/>,<Provide/>,<Footer/>]}/>
-              <Route path="/services" element={[<RoundedNav/>,<Services />,<Footer/>]} />
+              <Route path="/" element={ [<RoundedNav/>,<Homepage />,<ProductGrid/>,<AboutUs/>,<OverlayCards/>,<Service/>,<Footer/>]}/>
+              <Route path="/services" element={[<RoundedNav/>,<Services />,<Provide/>,<Footer/>]} />
               <Route path="/contact" element={[<RoundedNav/>,<ContactForm />,<Footer/>]} />
-               <Route path="/about" element={[<RoundedNav/>,<AboutHeading />,<TimelineMain/>,<Footer/>]} />
+              <Route path="/about" element={[<RoundedNav/>,<AboutHeading />,<TimelineMain/>,<Mission/>,<Footer/>]} />
         </Routes>
     </BrowserRouter>
   

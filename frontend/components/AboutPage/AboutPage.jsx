@@ -5,7 +5,7 @@ export function AboutHeading() {
   return (
     <div className="min-h-screen w-full bg-black flex flex-col items-center justify-center overflow-hidden px-4">
       {/* Heading */}
-      <h1 className="text-3xl sm:text-4xl md:text-6xl lg:text-7xl xl:text-8xl font-bold text-center text-white relative z-20 mt-28 sm:mt-24">
+      <h1 className="text-4xl md:text-6xl font-light text-center py-5 text-[#888891] tracking-tighter bg-[#0c0d0e] mt-24"> 
         Who We Are
       </h1>
 
@@ -32,7 +32,7 @@ export function AboutHeading() {
       </div>
 
       {/* Text section */}
-      <div className="bg-black text-white mt-8 sm:mt-10 font-sans text-sm sm:text-base md:text-lg text-justify leading-relaxed max-w-6xl px-4 sm:px-8 md:px-12">
+      <div className="bg-black text-white mt-8 sm:mt-10  text-sm sm:text-base md:text-lg text-justify  max-w-6xl px-4 sm:px-8 md:px-12">
         <p>
           SVG Electric & Control Products was started its business activities in
           the year 2017 by Mr.S.Venugopal B.E., DEEE, PGDIA. as a service

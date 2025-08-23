@@ -86,6 +86,7 @@ from Krishnagiri District, TamilNadu (India).
   ];
   return (
     <div className="relative w-full overflow-clip">
+      <h1 className="text-4xl md:text-5xl font-light text-center pt-5 text-[#888891] tracking-tighter bg-[#0c0d0e]">Our Evolution</h1>
       <Timeline data={data} />
     </div>
   );

@@ -41,9 +41,9 @@ export default function RoundedNav() {
          
           <Link to="/" className="text-white font-bold text-lg">
             <img
-              src="/logo.jpeg"
+              src="/svglogoplane.png"
                 alt="Logo"
-                className="h-12  w-20 rounded-full "
+                className="h-20  w-20 rounded-full "
                 />
           </Link>
 
@@ -51,7 +51,8 @@ export default function RoundedNav() {
           <div className="hidden md:flex items-center space-x-6">
             {navLinks.map((link) => (
               <Link
-              
+                 onClick={() => window.scrollTo({ top: 0, behavior: "instant" })}
+
                 key={link.label}
                 to={link.href}
                 className="text-white font-medium hover:text-[#fa6e43] transition-colors"
@@ -59,7 +60,10 @@ export default function RoundedNav() {
                 {link.label}
               </Link>
             ))}
-            <Link to ="/contact" className="px-4 py-2 cursor-pointer bg-[#fa6e43] text-white rounded-full hover:bg-[#e55d34] transition-colors">
+            <Link 
+            onClick={() => window.scrollTo({ top: 0, behavior: "instant" })}
+
+            to ="/contact" className="px-4 py-2 cursor-pointer bg-[#fa6e43] text-white rounded-full hover:bg-[#e55d34] transition-colors">
                 Contact Us
               </Link>
           </div>
